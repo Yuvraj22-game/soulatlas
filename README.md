@@ -126,6 +126,8 @@ The test starts a local Uvicorn server, completes the 19-question flow, submits 
 4. Open the assigned HTTPS URL and verify `/api/health`, `/api/docs-source`, and the share controls. `PUBLIC_SITE_URL` is set to `https://soulatlas.onrender.com` in the Blueprint; update it to the exact HTTPS origin in the Render dashboard if the domain changes, then redeploy.
 5. Social preview metadata is served from the home page and uses `/static/social-preview.png`. Social platforms may cache previews; use their preview refresh tools after a metadata change.
 
+Search engines can fetch `/sitemap.xml` and `/robots.txt`. Both use `PUBLIC_SITE_URL`; the robots file allows public pages and points to the sitemap while excluding API and documentation paths.
+
 The Blueprint selects Render's `free` plan where available. Plan availability, limits and terms can change; confirm them in Render before publishing. The application stores no user reports on disk and does not depend on persistent storage. Do not deploy as a static-only site.
 
 ### Docker

@@ -10,6 +10,7 @@ from pathlib import Path
 from threading import BoundedSemaphore
 from typing import Literal
 from urllib.parse import urlsplit
+from xml.etree import ElementTree
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from fastapi import FastAPI, HTTPException, Request as FastAPIRequest
 from fastapi.staticfiles import StaticFiles
@@ -95,6 +96,25 @@ class Request(BaseModel):
 
 @app.get('/api/health')
 def health(): return {'status':'ok'}
+
+@app.get('/sitemap.xml',include_in_schema=False)
+def sitemap():
+    root=ElementTree.Element('urlset',{'xmlns':'http://www.sitemaps.org/schemas/sitemap/0.9'})
+    entry=ElementTree.SubElement(root,'url')
+    ElementTree.SubElement(entry,'loc').text=f'{public_site_url()}/'
+    return Response(ElementTree.tostring(root,encoding='utf-8',xml_declaration=True),media_type='application/xml')
+
+@app.get('/robots.txt',include_in_schema=False)
+def robots():
+    content=(
+        'User-agent: *\n'
+        'Allow: /\n'
+        'Disallow: /api/\n'
+        'Disallow: /docs\n'
+        'Disallow: /openapi.json\n\n'
+        f'Sitemap: {public_site_url()}/sitemap.xml\n'
+    )
+    return Response(content,media_type='text/plain')
 
 def _https_origin(value):
     try:
