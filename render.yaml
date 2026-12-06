@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: soulatlas
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips=*
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.18
+      - key: PUBLIC_SITE_URL
+        value: https://soulatlas.onrender.com

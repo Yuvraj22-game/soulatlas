@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070914">
+  <meta name="description" content="Discover your astrocartography map with SoulAtlas: a thoughtful, original exploration of place and planetary lines.">
+  <meta name="public-site-url" content="__PUBLIC_SITE_URL__">
+  <link rel="canonical" href="__PUBLIC_SITE_URL__/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SoulAtlas">
+  <meta property="og:title" content="SoulAtlas — Somewhere in the world, you belong">
+  <meta property="og:description" content="Discover your astrocartography map with SoulAtlas: a thoughtful, original exploration of place and planetary lines.">
+  <meta property="og:url" content="__PUBLIC_SITE_URL__/">
+  <meta property="og:image" content="__PUBLIC_SITE_URL__/static/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SoulAtlas — Somewhere in the world, you belong">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SoulAtlas — Somewhere in the world, you belong">
+  <meta name="twitter:description" content="Discover your astrocartography map with SoulAtlas: a thoughtful, original exploration of place and planetary lines.">
+  <meta name="twitter:image" content="__PUBLIC_SITE_URL__/static/social-preview.png">
+  <title>SoulAtlas — Somewhere in the world, you belong</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="preload" href="/static/world.png" as="image">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="ambient" aria-hidden="true"><div class="starfield"></div><div class="nebula nebula-one"></div><div class="nebula nebula-two"></div></div>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="SoulAtlas home"><span class="brand-symbol" aria-hidden="true">✳</span><span>SOUL<span class="brand-light">ATLAS</span></span></a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#how-it-works">The method</a>
+    <a href="#pathways">Explore</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="header-end"><span class="privacy-tag"><span aria-hidden="true"></span>Private by design</span><button class="nav-cta" id="navStart" type="button">Begin your journey <span aria-hidden="true">↗</span></button></div>
+</header>
+
+<main id="main">
+  <section id="intro" class="hero">
+    <div class="hero-copy reveal is-visible">
+      <p class="eyebrow"><span class="eyebrow-star">✦</span> A personal map of possibility</p>
+      <h1 id="hero-title">Somewhere in the world,<br><em>you belong.</em></h1>
+      <p class="hero-lead">A birth chart, traced across the Earth. Explore the places your planetary lines pass through—then decide what resonates with you.</p>
+      <div class="hero-actions">
+        <button id="start" class="primary"><span>Discover your soul home</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+        <a href="#how-it-works" class="quiet-link">How it works <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="disclaimer"><span aria-hidden="true">◈</span> A reflective tool, not a promise or a prediction.</p>
+    </div>
+    <div class="hero-visual reveal is-visible" aria-label="An illustrated rotating Earth surrounded by planetary orbits">
+      <div class="orbit orbit-a"><span class="orbit-dot"></span></div>
+      <div class="orbit orbit-b"><span class="orbit-dot"></span></div>
+      <div class="orbit orbit-c"><span class="orbit-dot"></span></div>
+      <div class="earth-wrap"><button id="earthControl" class="earth" type="button" aria-label="Pause rotating Earth illustration" aria-pressed="false"><span class="earth-map"></span><span class="earth-glow"></span></button><div class="earth-shadow"></div></div>
+      <div class="hero-coordinate coordinate-one"><span class="coordinate-mark"></span><span>YOUR SKY<br><b>YOUR WORLD</b></span></div>
+      <div class="hero-coordinate coordinate-two"><span>37° 46' N<br>122° 25' W</span><span class="coordinate-mark"></span></div>
+      <span class="hero-star star-a">✧</span><span class="hero-star star-b">·</span><span class="hero-star star-c">✦</span>
+    </div>
+    <a class="scroll-cue" href="#how-it-works"><span class="scroll-line"></span>Scroll to explore</a>
+  </section>
+
+  <section id="how-it-works" class="story-section section-frame">
+    <div class="section-index reveal">01 <span>— THE IDEA</span></div>
+    <div class="story-grid">
+      <div class="story-title reveal"><p class="eyebrow">The sky, mapped to Earth</p><h2>One moment.<br><em>Forty pathways.</em></h2></div>
+      <div class="story-copy reveal"><p>Astrocartography places the planets from your birth moment onto a world map. Each line marks where a planet was rising, setting, or at its highest or lowest point.</p><p>SoulAtlas calculates those positions from your birth date, local time, and time zone. The map is a lens for reflection—not a scientific measure of what a place will bring.</p><button id="storyStart" class="text-link" type="button">Explore your map <span aria-hidden="true">↗</span></button></div>
+    </div>
+    <div class="pathway-strip reveal" id="pathways">
+      <article class="pathway pathway-career"><span class="pathway-symbol">↗</span><p class="pathway-number">01 / AMBITION</p><h3>Career &amp; recognition</h3><span class="pathway-line"></span><p>Where you may find a stage for your next chapter.</p></article>
+      <article class="pathway pathway-love"><span class="pathway-symbol">♡</span><p class="pathway-number">02 / CONNECTION</p><h3>Love &amp; belonging</h3><span class="pathway-line"></span><p>Explore the places associated with connection.</p></article>
+      <article class="pathway pathway-growth"><span class="pathway-symbol">✧</span><p class="pathway-number">03 / POSSIBILITY</p><h3>Growth &amp; abundance</h3><span class="pathway-line"></span><p>See where new perspectives could take root.</p></article>
+      <article class="pathway pathway-peace"><span class="pathway-symbol">☾</span><p class="pathway-number">04 / STILLNESS</p><h3>Home &amp; inner peace</h3><span class="pathway-line"></span><p>Find a quieter way to think about home.</p></article>
+      <article class="pathway pathway-purpose"><span class="pathway-symbol">⌘</span><p class="pathway-number">05 / BECOMING</p><h3>Purpose &amp; change</h3><span class="pathway-line"></span><p>Follow the lines that invite reinvention.</p></article>
+    </div>
+  </section>
+
+  <section id="quiz" class="quiz-shell app-screen" hidden aria-labelledby="question">
+    <div class="quiz-chrome"><button class="text-button" id="back" type="button"><span aria-hidden="true">←</span> Back</button><span id="step" class="step-count"></span><button class="text-button save-status" type="button" aria-label="Questionnaire progress is saved on this device"><span class="save-dot"></span> Saved on this device</button></div>
+    <div class="progress-track" role="progressbar" aria-label="Question progress" aria-valuemin="1" aria-valuemax="19"><div id="bar"></div><span class="progress-star">✦</span></div>
+    <div class="question-layout">
+      <div class="question-intro"><p class="eyebrow" id="question-kicker">A little about you</p><span id="question-symbol" class="question-symbol" aria-hidden="true">✦</span></div>
+      <div class="question-body"><h2 id="question" tabindex="-1"></h2><p id="help" class="muted"></p><div id="options" class="options" role="group" aria-labelledby="question"></div><p class="error" id="quizError" role="alert" aria-live="polite"></p><div class="step-actions"><button id="next" class="primary" type="button" disabled><span>Continue</span><span class="button-arrow" aria-hidden="true">→</span></button><span class="keyboard-hint">Use ↑ ↓ to choose · Enter to continue</span></div></div>
+    </div>
+    <p class="quiz-privacy">Your answers stay in this browser until you clear them. Birth details are not saved here.</p>
+  </section>
+
+  <section id="review" class="review-shell app-screen" hidden aria-labelledby="review-title">
+    <button class="text-button" id="reviewBack" type="button"><span aria-hidden="true">←</span> Back to questions</button>
+    <p class="eyebrow">Before we continue</p><h2 id="review-title" tabindex="-1">A moment to review.</h2><p class="muted">These answers help shape your personal profile. They don't change the planetary calculations.</p>
+    <div id="reviewList" class="review-list"></div><button id="reviewContinue" class="primary" type="button"><span>Continue to your birth details</span><span class="button-arrow" aria-hidden="true">→</span></button>
+  </section>
+
+  <section id="birth" class="birth-shell app-screen" hidden aria-labelledby="birth-title">
+    <button id="birthBack" class="text-button" type="button"><span aria-hidden="true">←</span> Back to review</button>
+    <div class="birth-layout"><div class="birth-copy"><p class="eyebrow">The moment that makes your map</p><h2 id="birth-title" tabindex="-1">Where were the stars when you arrived?</h2><p class="muted">An accurate local birth time helps us place each line. If you don't know the exact minute, use your best available record.</p><div class="birth-note"><span>✦</span><p><b>Your privacy matters.</b><br>We calculate in memory. Your birth details aren't saved to your browser or account.</p></div></div>
+    <form id="birthForm" novalidate>
+      <div class="field-grid"><label>Birth date<input id="date" type="date" required min="1800-01-01"></label><label>Local birth time<input id="time" type="time" required step="60"></label></div>
+      <label>Birth city and country<input id="place" placeholder="City, country" required maxlength="100" autocomplete="off"></label>
+      <label>Birthplace time zone (IANA)<input id="tz" list="zones" required value="UTC" placeholder="America/New_York" autocomplete="off"><datalist id="zones"></datalist></label>
+      <div class="timezone-helper"><button id="suggestTimezone" class="text-link" type="button">Use device time zone: <span id="deviceTimezone"></span></button><span>only if it matches your birthplace</span></div>
+      <p class="field-note">Choose the time zone at your birthplace. We can't reliably infer it from a city name without geocoding. <a href="https://en.wikipedia.org/wiki/List_of_tz_database_time_zones" target="_blank" rel="noopener noreferrer">Browse time zones</a></p>
+      <label>Repeated clock time<select id="fold" aria-describedby="foldHelp"><option value="0">First occurrence (default)</option><option value="1">Second occurrence</option></select></label><p id="foldHelp" class="field-note">Only needed when clocks moved backward and the local time happened twice.</p>
+      <label>Scoring lens<select id="mode"><option value="personalized">Personalized — based on your priorities</option><option value="original">Original — fixed original weights</option><option value="neutral">Equal category weights</option></select></label>
+      <p class="field-note">Your priorities affect the ranking heuristic. Other answers only personalize the profile.</p>
+      <button type="submit" id="generate" class="primary"><span class="button-label">Calculate my map</span><span class="button-arrow" aria-hidden="true">↗</span></button><p id="birthError" class="error" role="alert" aria-live="polite"></p>
+    </form></div>
+  </section>
+
+  <section id="calculating" class="loading-screen app-screen" hidden aria-live="polite" aria-labelledby="loading-title">
+    <div class="loading-orbit"><div class="loading-earth"><div class="loading-earth-map"></div></div><span class="loading-satellite"></span></div>
+    <p class="eyebrow">A moment under the stars</p><h2 id="loading-title">Drawing your map.</h2><p id="loadingMessage" class="loading-message">Calculating your planetary positions...</p><div class="loading-track"><div></div></div><p class="loading-note">The calculations are happening now. Your atlas will appear as soon as they're complete.</p>
+  </section>
+
+  <section id="results" class="results app-screen" hidden aria-live="polite">
+    <div class="results-intro"><p class="eyebrow">Your personal atlas · <span id="resultUtc"></span></p><h1 id="headline"></h1><p id="profile" class="muted"></p></div>
+    <section class="soul-home reveal" aria-labelledby="soul-home-title">
+      <div class="soul-home-map-wrap"><canvas id="soulHomeMap" width="900" height="520" aria-label="Map showing the location of your soul home"></canvas><div class="map-coordinate" id="homeCoordinate"></div><span class="destination-ping" aria-hidden="true"></span></div>
+      <div class="soul-home-copy"><p class="eyebrow">Your soul home</p><div class="destination-title"><span id="homeFlag" class="country-flag" aria-hidden="true">✦</span><h2 id="soul-home-title"></h2></div><p id="homeCountry" class="destination-country"></p><p id="homeDescription" class="destination-description"></p><div class="destination-data"><div><span class="data-label">Closest reference</span><b id="homeLine"></b></div><div><span class="data-label">Distance</span><b id="homeDistance"></b></div><div><span class="data-label">Model score</span><b id="homeScore"></b></div></div><button id="focusHome" class="text-link" type="button">Find it on your world map <span aria-hidden="true">↗</span></button><p class="score-note">A score from this model—not a probability or promise.</p></div>
+    </section>
+    <div class="reveal-header reveal"><p class="eyebrow">Your planetary chapters</p><h2>Six ways to see the map.</h2><p class="muted">Each destination is selected using the existing model's reference lines and category scores.</p></div>
+    <div id="highlights" class="chapter-grid"></div>
+    <section class="panel map-panel reveal" aria-labelledby="map-title">
+      <div class="panel-heading"><div><p class="eyebrow">Calculated paths · 40 lines</p><h2 id="map-title">Your world, in motion.</h2><p class="muted">Drag to pan · scroll to zoom · select a line or city for details.</p></div><div class="map-top-actions"><button id="fullscreenMap" class="secondary small-button" type="button">Expand map</button><button id="resetMap" class="secondary small-button" type="button">Reset</button></div></div>
+      <div class="map-tools"><label class="city-search"><span aria-hidden="true">⌕</span><input id="citySearch" type="search" placeholder="Search a recommended city" aria-label="Search a recommended city"><button id="clearSearch" type="button" aria-label="Clear city search" hidden>×</button></label><button id="zoomOut" class="icon-button" type="button" aria-label="Zoom out">−</button><button id="zoomIn" class="icon-button" type="button" aria-label="Zoom in">+</button><button id="focusHomeMap" class="secondary small-button" type="button">Focus soul home</button></div>
+      <div id="angleFilters" class="angle-filters" aria-label="Show or hide planetary line types"></div>
+      <div id="mapContainer" class="map-container"><canvas id="map" width="1440" height="720" tabindex="0" aria-label="Interactive world astrocartography map. Arrow keys pan, plus and minus zoom, zero resets."></canvas><div id="mapTooltip" class="map-tooltip" role="tooltip" hidden></div><button id="exitFullscreenMap" class="fullscreen-close" type="button" hidden>Close expanded map ×</button></div>
+      <div class="map-legend"><div id="planetLegend" class="planet-legend"></div><div class="angle-legend"><span><i class="line-sample line-mc"></i>MC · culmination</span><span><i class="line-sample line-ic"></i>IC · lower culmination</span><span><i class="line-sample line-ac"></i>AC · rising</span><span><i class="line-sample line-dc"></i>DC · setting</span><span><i class="city-sample"></i>Recommended city</span></div></div>
+      <div class="map-actions"><button id="downloadMap" class="secondary" type="button">Download map image</button><p class="small">Base map is illustrative; city coordinates and planetary lines come from the original dataset and calculation.</p></div>
+      <div id="mapSelection" class="map-selection" aria-live="polite">Select a marker or planetary path to explore its details.</div>
+    </section>
+    <section class="leaderboard-section reveal" aria-labelledby="top-title"><div class="leaderboard-heading"><div><p class="eyebrow">The city index</p><h2 id="top-title">Places on your map.</h2><p class="muted">Ranked with the selected model weights. Expand a city to see its nearest lines.</p></div><div class="compare-controls"><span id="compareCount">0 / 2 selected</span><button id="compareButton" class="secondary small-button" type="button" disabled>Compare</button></div></div><div id="comparePanel" class="compare-panel" hidden></div><div id="top" class="leaderboard"></div></section>
+    <details class="method-details reveal"><summary>How to read these model scores <span aria-hidden="true">＋</span></summary><div class="method-content"><p>Scores combine the original signed planetary-angle category weights with your selected overall weights. They are relative model outputs, can be negative or exceed 100, and are not compatibility probabilities or scientifically validated predictions.</p><p id="meta" class="small"></p><div><h3>Weight mix</h3><div id="weights"></div></div><h3>Japan comparison</h3><div id="japan"></div><h3>Calculated planetary meridians</h3><div id="planets"></div><h3>What each line means</h3><div id="planetExplanations" class="planet-explanations"></div></div></details>
+    <div class="results-actions">
+      <label class="share-format-label" for="shareFormat">Card format
+        <select id="shareFormat"><option value="story">Instagram Story · 1080 × 1920</option><option value="post">Instagram Post · 1080 × 1080</option></select>
+      </label>
+      <button id="shareHome" class="secondary" type="button">Share soul home card</button>
+      <button id="downloadShareCard" class="secondary" type="button">Download share card</button>
+      <button id="copyShareLink" class="secondary" type="button">Copy link</button>
+      <button id="downloadReport" class="secondary" type="button">Download report JSON</button>
+      <button id="restart" class="text-button" type="button">Begin again <span aria-hidden="true">↻</span></button>
+    </div>
+    <p id="shareStatus" class="share-status" role="status" aria-live="polite"></p>
+    <p class="results-disclaimer">Astrocartography is a symbolic practice, not a scientifically proven method. Consider real-world needs and trusted advice for important decisions.</p>
+  </section>
+</main>
+<footer id="about" class="site-footer"><div class="footer-top"><a class="brand" href="/" aria-label="SoulAtlas home"><span class="brand-symbol" aria-hidden="true">✳</span><span>SOUL<span class="brand-light">ATLAS</span></span></a><p>A map for curiosity.<br>Space for your own meaning.</p><button id="footerStart" class="text-link" type="button">Create your atlas <span aria-hidden="true">↗</span></button></div><div class="footer-bottom"><span>Independent open source · AGPL-3.0-or-later</span><span><a href="/api/docs-source">Complete source</a> · <a href="/docs">API</a> · No affiliation with Hint</span></div><p class="footer-disclaimer">No account, tracking, paid APIs, or stored birth details. Scores are model outputs for reflection—not compatibility probabilities or scientific predictions.</p></footer>
+</body>
+</html>
